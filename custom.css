@@ -1,0 +1,23 @@
+/* Make category cards into real blocks */
+.category-card {
+  display: block !important;
+  height: 220px !important;
+  border-radius: 20px !important;
+  padding: 20px !important;
+  background: inherit !important;
+  transition: transform 0.25s cubic-bezier(0.25, 1.25, 0.5, 1),
+              box-shadow 0.25s ease !important;
+}
+
+/* Bounce hover effect */
+.category-card:hover {
+  transform: translateY(-10px) scale(1.05) !important;
+  box-shadow: 0 14px 28px rgba(0,0,0,0.18) !important;
+}
+
+/* Make links behave like cards */
+.category-link {
+  text-decoration: none !important;
+  color: inherit !important;
+  display: block !important;
+}
